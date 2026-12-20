@@ -1,6 +1,6 @@
 # k-publish-braille
 
-K1959 · 点字转写 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1959 · 点字转写 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 六点制盲文 (Grade-1 Braille) 点字转写器，将英文小写/大写字母、空格与数字 (自动插入数符 0x3C) 映射为 6 位点阵码并拒绝控制字符。
 
@@ -11,7 +11,7 @@ K1959 · 点字转写 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import publish_braille;`：
 
 ```sh
-k add kense-labs/k-publish-braille --version "^0.1.0"
+k add kense-labs/k-publish-braille --version "^0.1.1"
 k lock
 k audit
 ```
