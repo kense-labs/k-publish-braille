@@ -1,7 +1,7 @@
 namespace publish_braille;
 
 import std;
-import .internal.core;
+import .internal.publish_braille_core;
 
 struct BrailleOut {
     ok:         bool = false,
@@ -30,7 +30,7 @@ fn translate_text(text: const u8[:]) -> BrailleOut {
             cells += 1;
             in_num = false;
         } else if (c >= 65 && c <= 90) || (c >= 97 && c <= 122) {
-            let mask = core::letter_cell(c);
+            let mask = publish_braille_core::letter_cell(c);
             if first_c < 0 { first_c = mask; }
             cells += 1;
             in_num = false;
