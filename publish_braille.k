@@ -10,13 +10,13 @@ struct BrailleOut {
     first_cell: i64  = 0,
 }
 
-fn braille_diagnostic(rc: i64) -> const u8[:] {
+inline fn braille_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "empty_braille_input"; }
     return "unsupported_braille_character";
 }
 
-fn translate_text(text: const u8[:]) -> BrailleOut {
+inline fn translate_text(text: const u8[:]) -> BrailleOut {
     if text.len == 0 {
         return BrailleOut { ok: false, rc: 1, .. };
     }
